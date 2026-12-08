@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dipak Education - Study notes, mock tests, PDF resources and job updates.">
+  <title>Dipak Education | Learn. Practice. Succeed.</title>
+  <style>
+    :root{--navy:#12366b;--blue:#2463b5;--ink:#17243a;--muted:#617087;--bg:#f4f7fc;--white:#fff;--line:#e4eaf3}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .topbar{background:var(--navy);color:#fff;padding:13px 6%;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .brand{font-size:1.25rem;font-weight:800;letter-spacing:.2px}
+    nav{display:flex;gap:20px;flex-wrap:wrap;font-size:.95rem}
+    nav a{opacity:.92} nav a:hover{opacity:1;text-decoration:underline}
+    .hero{background:linear-gradient(130deg,#12366b,#2874c8);color:#fff;padding:76px 6% 82px}
+    .hero-inner{max-width:1100px;margin:auto}
+    .eyebrow{display:inline-block;background:#ffffff20;border:1px solid #ffffff55;border-radius:30px;padding:6px 13px;font-size:.8rem;font-weight:700;letter-spacing:1px}
+    h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.12;margin:18px 0 14px}
+    .hero p{max-width:650px;color:#e6efff;font-size:1.08rem;margin:0 0 27px}
+    .btn{display:inline-block;background:#fff;color:var(--navy);font-weight:700;padding:12px 20px;border-radius:9px}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px #061b3b30}
+    main{max-width:1100px;margin:auto;padding:42px 6% 60px}
+    .section-head{text-align:center;margin-bottom:24px}
+    .section-head h2{font-size:1.85rem;margin:0 0 6px}
+    .section-head p{margin:0;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:var(--white);border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 5px 18px #18365d08}
+    .card .icon{font-size:2rem}
+    .card h3{margin:10px 0 5px;font-size:1.08rem}
+    .card p{margin:0;color:var(--muted);font-size:.94rem}
+    .resource{margin-top:44px}
+    .resource-box{background:#fff;border:1px solid var(--line);border-radius:15px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .resource-box h3{margin-top:0}
+    .resource-box ul{padding-left:20px;color:var(--muted)}
+    .notice{background:#eaf2ff;border-left:4px solid var(--blue);padding:13px 15px;border-radius:7px;color:#24446e;font-size:.92rem}
+    .contact{margin-top:42px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:15px;padding:28px}
+    footer{text-align:center;background:#102d56;color:#dbe7fa;padding:22px 6%;font-size:.9rem}
+    footer span{color:#fff;font-weight:700}
+    @media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.resource-box{grid-template-columns:1fr}.hero{padding:58px 6%}.topbar{align-items:flex-start}nav{gap:12px}}
+    @media(max-width:420px){.grid{grid-template-columns:1fr}.topbar{display:block}nav{margin-top:10px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">📚 Dipak Education</a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#resources">Resources</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <span class="eyebrow">WELCOME STUDENTS</span>
+      <h1>Learn. Practice.<br> Succeed.</h1>
+      <p>Your learning journey starts here. Explore study notes, practice mock tests, find useful PDF resources and stay updated with education and job news.</p>
+      <a class="btn" href="#services">Explore Learning →</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="services">
+      <div class="section-head">
+        <h2>Our Learning Services</h2>
+        <p>Useful learning resources, all in one place.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="icon">📘</div><h3>Study Notes</h3><p>Easy-to-understand notes to support your daily study.</p></article>
+        <article class="card"><div class="icon">📝</div><h3>Mock Tests</h3><p>Practice questions and prepare confidently for exams.</p></article>
+        <article class="card"><div class="icon">📄</div><h3>PDF Resources</h3><p>Keep your study materials organised and accessible.</p></article>
+        <article class="card"><div class="icon">💼</div><h3>Job Updates</h3><p>Find education, admit card, result and job information.</p></article>
+      </div>
+    </section>
+
+    <section class="resource" id="resources">
+      <div class="section-head">
+        <h2>Start Learning Today</h2>
+        <p>Choose a section and keep moving towards your goals.</p>
+      </div>
+      <div class="resource-box">
+        <div>
+          <h3>For Students</h3>
+          <ul><li>Subject-wise study notes</li><li>Practice questions and mock tests</li><li>Downloadable learning materials</li><li>Exam preparation tips</li></ul>
+        </div>
+        <div>
+          <h3>Latest Information</h3>
+          <ul><li>Government and private job updates</li><li>Admit card and result announcements</li><li>Scholarship and admission information</li><li>Important education notices</li></ul>
+        </div>
+      </div>
+      <p class="notice">Note: This is the first version of your website. Add your own notes, PDF links, mock tests and verified job notifications before sharing it with students.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact Dipak Education</h2>
+      <p>Have a question or a suggestion? We would love to hear from you.</p>
+      <p><strong>Email:</strong> Add your education website email here</p>
+    </section>
+  </main>
+
+  <footer>© 2026 <span>Dipak Education</span>. All Rights Reserved.</footer>
+</body>
+</html>
